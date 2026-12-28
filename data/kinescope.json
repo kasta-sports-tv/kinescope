@@ -1,0 +1,11 @@
+{
+  "updated_at": null,
+  "timezone": "Europe/Kyiv",
+  "source": "https://sportcast.online/api/events",
+  "events_total": 0,
+  "events_selected": 0,
+  "events_collected": 0,
+  "events_failed": 0,
+  "events": [],
+  "errors": []
+}
