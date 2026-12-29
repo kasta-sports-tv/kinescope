@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T17:48:35+02:00",
+  "updated_at": "2026-12-29T22:25:16+02:00",
   "timezone": "Europe/Kyiv",
   "source": "https://sportcast.online/api/events",
   "events_total": 278,
   "events_selected": 27,
-  "events_collected": 14,
-  "events_failed": 13,
+  "events_collected": 15,
+  "events_failed": 12,
   "events": [
     {
       "event_id": "shveytsariya_chehiya_wjc_reg_291226",
@@ -14,7 +14,7 @@
       "away": "Чехия",
       "sport": "hockey",
       "league": "WJC",
-      "status": "upcoming",
+      "status": "live",
       "datetime_source": "2026-12-29T21:00:00+03:00",
       "datetime_kyiv": "2026-12-29T20:00:00+02:00",
       "datetime_kyiv_display": "29.12.2026 20:00",
@@ -197,6 +197,27 @@
       "m3u8": "https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u8"
     },
     {
+      "event_id": "chikago_vegas_nhl_reg_301226",
+      "title": "Чикаго Блэкхокс - Вегас Голден Найтс",
+      "home": "Чикаго Блэкхокс",
+      "away": "Вегас Голден Найтс",
+      "sport": "hockey",
+      "league": "NHL",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T04:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T03:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 03:00",
+      "kinescope_id": "0cHv14QmyWoKGk2rs6YmXf",
+      "embed_url": "https://embed.new.video/0cHv14QmyWoKGk2rs6YmXf",
+      "streams": [
+        {
+          "title": "Чикаго - Вегас",
+          "m3u8": "https://live-ng.kinescopecdn.net/bcbf367c-c2c5-4cab-87c7-da2844dcae41/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/bcbf367c-c2c5-4cab-87c7-da2844dcae41/master.m3u8"
+    },
+    {
       "event_id": "shvetsiya_germaniya_wjc_reg_301226",
       "title": "Швеция - Германия",
       "home": "Швеция",
@@ -317,11 +338,6 @@
       "event_id": "siksers_kingz_nba_reg_301226",
       "title": "Филадельфия Севенти Сиксерс - Сакраменто Кингз",
       "error": "Request failed for https://embed.new.video/0cHv8tdCYfcB2Xrft94cef: HTTP Error 403: Forbidden"
-    },
-    {
-      "event_id": "chikago_vegas_nhl_reg_301226",
-      "title": "Чикаго Блэкхокс - Вегас Голден Найтс",
-      "error": "Request failed for https://embed.new.video/0cHv14QmyWoKGk2rs6YmXf: <urlopen error timed out>"
     },
     {
       "event_id": "hit_maveriks_nba_reg_301226",
