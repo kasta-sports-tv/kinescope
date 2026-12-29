@@ -42,13 +42,14 @@ class IframeParser(HTMLParser):
 def fetch(url, referer=SITE_URL, iframe=False):
     # A new Request is created for every attempt. Reusing one Request object
     # does not change headers and made the old three retries identical.
-    referers = [referer]
+    referers = ["https://embed.new.video/", referer]
     if iframe:
-        # Try the player origin first (seen as the Referer on football HLS
-        # requests), then the actual Sportcast page as a fallback.
-        for candidate in ("https://embed.new.video/", SITE_URL, "https://sportcast.pro/events"):
+        # Try the player origin first, then the actual Sportcast page.
+        for candidate in (SITE_URL, "https://sportcast.pro/events"):
             if candidate not in referers:
                 referers.append(candidate)
+    else:
+        referers = [referer]
 
     last_error = None
     attempts = referers if iframe else [referer] * 3
