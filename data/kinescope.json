@@ -1,33 +1,12 @@
 {
-  "updated_at": "2026-12-29T22:38:04+02:00",
+  "updated_at": "2026-12-29T23:23:29+02:00",
   "timezone": "Europe/Kyiv",
-  "source": "https://sportcast.online/api/events",
+  "source": "https://sportcast.pro/api/events",
   "events_total": 278,
-  "events_selected": 27,
-  "events_collected": 15,
+  "events_selected": 26,
+  "events_collected": 14,
   "events_failed": 12,
   "events": [
-    {
-      "event_id": "shveytsariya_chehiya_wjc_reg_291226",
-      "title": "Швейцария - Чехия",
-      "home": "Швейцария",
-      "away": "Чехия",
-      "sport": "hockey",
-      "league": "WJC",
-      "status": "live",
-      "datetime_source": "2026-12-29T21:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T20:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 20:00",
-      "kinescope_id": "0cHuZxMGv6MR6yvWcLet9y",
-      "embed_url": "https://embed.new.video/0cHuZxMGv6MR6yvWcLet9y",
-      "streams": [
-        {
-          "title": "Швейцария - Чехия",
-          "m3u8": "https://live-ng.kinescopecdn.net/e35471a0-9d9e-48bf-bd78-fe43e7e049d4/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/e35471a0-9d9e-48bf-bd78-fe43e7e049d4/master.m3u8"
-    },
     {
       "event_id": "finlyandiya_ssha_nhl_reg_291226",
       "title": "Финляндия - США",
