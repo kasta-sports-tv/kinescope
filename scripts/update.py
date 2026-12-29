@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect live and upcoming Kinescope HLS URLs from sportcast.online."""
+"""Collect live and upcoming Kinescope HLS URLs from sportcast.pro."""
 
 import json
 import re
@@ -13,8 +13,8 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-API_URL = "https://sportcast.online/api/events"
-SITE_URL = "https://sportcast.online/"
+API_URL = "https://sportcast.pro/api/events"
+SITE_URL = "https://sportcast.pro/"
 KYIV = ZoneInfo("Europe/Kyiv")
 HEADERS = {
     "User-Agent": (
@@ -22,7 +22,7 @@ HEADERS = {
         "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
     ),
     "Referer": SITE_URL,
-    "Origin": "https://sportcast.online",
+    "Origin": "https://sportcast.pro",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "uk-UA,uk;q=0.9,en-US;q=0.8,en;q=0.7",
     "Upgrade-Insecure-Requests": "1",
@@ -44,7 +44,7 @@ def fetch(url, referer=SITE_URL, iframe=False):
     # does not change headers and made the old three retries identical.
     referers = [referer]
     if iframe:
-        for candidate in ("https://sportcast.online/events", SITE_URL):
+        for candidate in ("https://sportcast.pro/events", SITE_URL):
             if candidate not in referers:
                 referers.append(candidate)
 
