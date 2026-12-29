@@ -22,7 +22,10 @@ HEADERS = {
         "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
     ),
     "Referer": SITE_URL,
-    "Accept": "application/json,text/html,*/*",
+    "Origin": "https://sportcast.online",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "uk-UA,uk;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Upgrade-Insecure-Requests": "1",
 }
 
 
@@ -36,19 +39,44 @@ class IframeParser(HTMLParser):
             self.src = dict(attrs).get("src")
 
 
-def fetch(url, referer=SITE_URL):
-    headers = dict(HEADERS)
-    headers["Referer"] = referer
-    request = Request(url, headers=headers)
+def fetch(url, referer=SITE_URL, iframe=False):
+    # A new Request is created for every attempt. Reusing one Request object
+    # does not change headers and made the old three retries identical.
+    referers = [referer]
+    if iframe:
+        for candidate in ("https://sportcast.online/events", SITE_URL):
+            if candidate not in referers:
+                referers.append(candidate)
+
     last_error = None
-    for attempt in range(3):
+    attempts = referers if iframe else [referer] * 3
+    for attempt, current_referer in enumerate(attempts, 1):
+        headers = dict(HEADERS)
+        headers["Referer"] = current_referer
+        if iframe:
+            headers.update({
+                "Sec-Fetch-Dest": "iframe",
+                "Sec-Fetch-Mode": "navigate",
+                "Sec-Fetch-Site": "cross-site",
+            })
+        request = Request(url, headers=headers)
         try:
             with urlopen(request, timeout=30) as response:
                 return response.read().decode("utf-8", errors="replace")
-        except (HTTPError, URLError, TimeoutError, OSError) as exc:
+        except HTTPError as exc:
+            body = exc.read(1200).decode("utf-8", errors="replace")
+            detail = " ".join(body.split())[:500]
+            last_error = RuntimeError(
+                f"HTTP {exc.code}; server={exc.headers.get('Server', 'unknown')}; "
+                f"content-type={exc.headers.get('Content-Type', 'unknown')}; "
+                f"body={detail or '[empty]'}"
+            )
+            if exc.code not in (403, 429, 500, 502, 503, 504):
+                break
+        except (URLError, TimeoutError, OSError) as exc:
             last_error = exc
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+        if attempt < len(attempts):
+            time.sleep(min(1.5 * attempt, 4))
     raise RuntimeError(f"Request failed for {url}: {last_error}")
 
 
@@ -185,7 +213,7 @@ def collect_event(event):
     if not iframe:
         raise ValueError("iframe URL not found in playerEmbed")
 
-    html = fetch(iframe, referer=SITE_URL)
+    html = fetch(iframe, referer=SITE_URL, iframe=True)
     options = parse_player_options(html)
     playlist = options.get("playlist") or []
     streams = []
