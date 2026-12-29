@@ -44,7 +44,9 @@ def fetch(url, referer=SITE_URL, iframe=False):
     # does not change headers and made the old three retries identical.
     referers = [referer]
     if iframe:
-        for candidate in ("https://sportcast.pro/events", SITE_URL):
+        # Try the player origin first (seen as the Referer on football HLS
+        # requests), then the actual Sportcast page as a fallback.
+        for candidate in ("https://embed.new.video/", SITE_URL, "https://sportcast.pro/events"):
             if candidate not in referers:
                 referers.append(candidate)
 
