@@ -1,203 +1,358 @@
 {
-  "updated_at": "2026-12-29T01:21:38+02:00",
+  "updated_at": "2026-12-29T17:48:35+02:00",
   "timezone": "Europe/Kyiv",
   "source": "https://sportcast.online/api/events",
-  "events_total": 269,
-  "events_selected": 16,
-  "events_collected": 9,
-  "events_failed": 7,
+  "events_total": 278,
+  "events_selected": 27,
+  "events_collected": 14,
+  "events_failed": 13,
   "events": [
     {
-      "event_id": "slovakiya_ssha_wjc_reg_281226",
-      "title": "Словакия - США",
-      "home": "Словакия",
+      "event_id": "shveytsariya_chehiya_wjc_reg_291226",
+      "title": "Швейцария - Чехия",
+      "home": "Швейцария",
+      "away": "Чехия",
+      "sport": "hockey",
+      "league": "WJC",
+      "status": "upcoming",
+      "datetime_source": "2026-12-29T21:00:00+03:00",
+      "datetime_kyiv": "2026-12-29T20:00:00+02:00",
+      "datetime_kyiv_display": "29.12.2026 20:00",
+      "kinescope_id": "0cHuZxMGv6MR6yvWcLet9y",
+      "embed_url": "https://embed.new.video/0cHuZxMGv6MR6yvWcLet9y",
+      "streams": [
+        {
+          "title": "Швейцария - Чехия",
+          "m3u8": "https://live-ng.kinescopecdn.net/e35471a0-9d9e-48bf-bd78-fe43e7e049d4/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/e35471a0-9d9e-48bf-bd78-fe43e7e049d4/master.m3u8"
+    },
+    {
+      "event_id": "finlyandiya_ssha_nhl_reg_291226",
+      "title": "Финляндия - США",
+      "home": "Финляндия",
       "away": "США",
       "sport": "hockey",
       "league": "WJC",
-      "status": "live",
-      "datetime_source": "2026-12-28T23:30:00+03:00",
-      "datetime_kyiv": "2026-12-28T22:30:00+02:00",
-      "datetime_kyiv_display": "28.12.2026 22:30",
-      "kinescope_id": "0cHsRSMSKkitJM6Yi9v2af",
-      "embed_url": "https://embed.new.video/0cHsRSMSKkitJM6Yi9v2af",
+      "status": "upcoming",
+      "datetime_source": "2026-12-29T23:30:00+03:00",
+      "datetime_kyiv": "2026-12-29T22:30:00+02:00",
+      "datetime_kyiv_display": "29.12.2026 22:30",
+      "kinescope_id": "0cHuZA8K4HxwsWFMBWwPBJ",
+      "embed_url": "https://embed.new.video/0cHuZA8K4HxwsWFMBWwPBJ",
       "streams": [
         {
-          "title": "Словакия - США",
-          "m3u8": "https://live-ng.kinescopecdn.net/b24c83a2-889f-49fc-b441-8f47fec2d4a7/master.m3u8"
+          "title": "Финляндия - США",
+          "m3u8": "https://live-ng.kinescopecdn.net/ba8a7f67-49bd-4f2b-9a6b-9ec1b1ddfe1e/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/b24c83a2-889f-49fc-b441-8f47fec2d4a7/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/ba8a7f67-49bd-4f2b-9a6b-9ec1b1ddfe1e/master.m3u8"
     },
     {
-      "event_id": "kanada_latviya_wjc_reg_291226",
-      "title": "Канада - Латвия",
-      "home": "Канада",
-      "away": "Латвия",
+      "event_id": "norvegiya_kanada_wjc_reg_301226",
+      "title": "Норвегия - Канада",
+      "home": "Норвегия",
+      "away": "Канада",
       "sport": "hockey",
       "league": "WJC",
-      "status": "live",
-      "datetime_source": "2026-12-29T02:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T01:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 01:00",
-      "kinescope_id": "0cHsRUDfp42ac8zo62bvm9",
-      "embed_url": "https://embed.new.video/0cHsRUDfp42ac8zo62bvm9",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T02:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T01:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 01:00",
+      "kinescope_id": "0cHuZCtDqU8cL87Lrrc9kf",
+      "embed_url": "https://embed.new.video/0cHuZCtDqU8cL87Lrrc9kf",
       "streams": [
         {
-          "title": "Канада - Латвия",
-          "m3u8": "https://live-ng.kinescopecdn.net/9c86ea77-7908-4210-b470-c14627ef5dca/master.m3u8"
+          "title": "Норвегия - Канада",
+          "m3u8": "https://live-ng.kinescopecdn.net/7b1340b8-1317-49e5-af58-fb5f55631cd3/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/9c86ea77-7908-4210-b470-c14627ef5dca/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/7b1340b8-1317-49e5-af58-fb5f55631cd3/master.m3u8"
     },
     {
-      "event_id": "florida_neshvill_nhl_reg_291226",
-      "title": "Флорида Пантерз - Нэшвилл Предаторз",
-      "home": "Флорида Пантерз",
-      "away": "Нэшвилл Предаторз",
+      "event_id": "monreal_kolambus_nhl_reg_301226",
+      "title": "Монреаль Канадиенс - Коламбус Блю Джекетс",
+      "home": "Монреаль Канадиенс",
+      "away": "Коламбус Блю Джекетс",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-29T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T02:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 02:00",
-      "kinescope_id": "0cHsRYSnMv13uV3yzwBfuu",
-      "embed_url": "https://embed.new.video/0cHsRYSnMv13uV3yzwBfuu",
+      "datetime_source": "2026-12-30T03:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 02:00",
+      "kinescope_id": "0cHuZQaG2m88Zdg2uas5B7",
+      "embed_url": "https://embed.new.video/0cHuZQaG2m88Zdg2uas5B7",
       "streams": [
         {
-          "title": "Флорида - Нэшвилл",
-          "m3u8": "https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8"
+          "title": "Монреаль - Коламбус",
+          "m3u8": "https://live-ng.kinescopecdn.net/b2dd69a9-500a-4a26-b3be-629b731b00a7/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/b2dd69a9-500a-4a26-b3be-629b731b00a7/master.m3u8"
     },
     {
-      "event_id": "baffalo_detroyt_nhl_reg_291226",
-      "title": "Баффало Сейбрз - Детройт Ред Уингз",
-      "home": "Баффало Сейбрз",
+      "event_id": "ottava_dallas_nhl_reg_301226",
+      "title": "Оттава Сенаторз - Даллас Старз",
+      "home": "Оттава Сенаторз",
+      "away": "Даллас Старз",
+      "sport": "hockey",
+      "league": "NHL",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T03:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 02:00",
+      "kinescope_id": "0cHuZR2g3p1CytSAR59ksU",
+      "embed_url": "https://embed.new.video/0cHuZR2g3p1CytSAR59ksU",
+      "streams": [
+        {
+          "title": "Оттава - Даллас",
+          "m3u8": "https://live-ng.kinescopecdn.net/2498ea2d-d90a-4099-bbfd-2a73721c739b/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/2498ea2d-d90a-4099-bbfd-2a73721c739b/master.m3u8"
+    },
+    {
+      "event_id": "pittsburg_karolina_nhl_reg_301226",
+      "title": "Питтсбург Пингвинз - Каролина Харрикейнз",
+      "home": "Питтсбург Пингвинз",
+      "away": "Каролина Харрикейнз",
+      "sport": "hockey",
+      "league": "NHL",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T03:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 02:00",
+      "kinescope_id": "0cHuZSGiA1mQ4K2TRcYBRf",
+      "embed_url": "https://embed.new.video/0cHuZSGiA1mQ4K2TRcYBRf",
+      "streams": [
+        {
+          "title": "Питтсбург - Каролина",
+          "m3u8": "https://live-ng.kinescopecdn.net/88f777c3-6c17-4759-bbcd-8cd837bcac20/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/88f777c3-6c17-4759-bbcd-8cd837bcac20/master.m3u8"
+    },
+    {
+      "event_id": "reyndzhers_detroyt_nhl_reg_301226",
+      "title": "Нью-Йорк Рейнджерс - Детройт Ред Уингз",
+      "home": "Нью-Йорк Рейнджерс",
       "away": "Детройт Ред Уингз",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-29T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T02:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 02:00",
-      "kinescope_id": "0cHsS16tRYZfNQRbMkFReE",
-      "embed_url": "https://embed.new.video/0cHsS16tRYZfNQRbMkFReE",
+      "datetime_source": "2026-12-30T03:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 02:00",
+      "kinescope_id": "0cHuZWNUywkuJF1QXK9aAu",
+      "embed_url": "https://embed.new.video/0cHuZWNUywkuJF1QXK9aAu",
       "streams": [
         {
-          "title": "Баффало - Детройт",
-          "m3u8": "https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8"
+          "title": "Рейнджерс - Детройт",
+          "m3u8": "https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8"
     },
     {
-      "event_id": "vashington_edmonton_nhl_reg_291226",
-      "title": "Вашингтон Кэпиталз - Эдмонтон Ойлерз",
-      "home": "Вашингтон Кэпиталз",
-      "away": "Эдмонтон Ойлерз",
+      "event_id": "tampa_neshvill_nhl_reg_301226",
+      "title": "Тампа-Бэй Лайтнинг - Нэшвилл Предаторз",
+      "home": "Тампа-Бэй Лайтнинг",
+      "away": "Нэшвилл Предаторз",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-29T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T02:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 02:00",
-      "kinescope_id": "0cHsS37YsBRviYaswefg3m",
-      "embed_url": "https://embed.new.video/0cHsS37YsBRviYaswefg3m",
+      "datetime_source": "2026-12-30T03:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 02:00",
+      "kinescope_id": "0cHuZYtk9Aki9Y9ePuuf8o",
+      "embed_url": "https://embed.new.video/0cHuZYtk9Aki9Y9ePuuf8o",
       "streams": [
         {
-          "title": "Вашингтон - Эдмонтон",
-          "m3u8": "https://live-ng.kinescopecdn.net/995118fa-f0aa-4ca2-abb1-fc68678e6381/master.m3u8"
+          "title": "Тампа - Нэшвилл",
+          "m3u8": "https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/995118fa-f0aa-4ca2-abb1-fc68678e6381/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u8"
     },
     {
-      "event_id": "karolina_tampa_nhl_reg_291226",
-      "title": "Каролина Харрикейнз - Тампа-Бэй Лайтнинг",
-      "home": "Каролина Харрикейнз",
-      "away": "Тампа-Бэй Лайтнинг",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-29T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T02:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 02:00",
-      "kinescope_id": "0cHsS48nNvARmWQjbcwsXE",
-      "embed_url": "https://embed.new.video/0cHsS48nNvARmWQjbcwsXE",
-      "streams": [
-        {
-          "title": "Каролина - Тампа",
-          "m3u8": "https://live-ng.kinescopecdn.net/c30a7276-a17c-42ac-baac-ecf3f6e773ec/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/c30a7276-a17c-42ac-baac-ecf3f6e773ec/master.m3u8"
-    },
-    {
-      "event_id": "vinnipeg_san_hose_nhl_reg_291226",
-      "title": "Виннипег Джетс - Сан-Хосе Шаркс",
-      "home": "Виннипег Джетс",
+      "event_id": "kalgari_san_hose_nhl_reg_301226",
+      "title": "Калгари Флэймз - Сан-Хосе Шаркс",
+      "home": "Калгари Флэймз",
       "away": "Сан-Хосе Шаркс",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-29T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-29T02:00:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 02:00",
-      "kinescope_id": "0cHsS54MheLPvBVcv4CAWQ",
-      "embed_url": "https://embed.new.video/0cHsS54MheLPvBVcv4CAWQ",
+      "datetime_source": "2026-12-30T04:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T03:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 03:00",
+      "kinescope_id": "0cHv122W1pNj7JFXw4ihyd",
+      "embed_url": "https://embed.new.video/0cHv122W1pNj7JFXw4ihyd",
       "streams": [
         {
-          "title": "Виннипег - Сан-Хосе",
-          "m3u8": "https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8"
+          "title": "Калгари - Сан-Хосе",
+          "m3u8": "https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u8"
     },
     {
-      "event_id": "layons_dzhayents_nfl_reg_291226",
-      "title": "Детройт Лайонс  - Нью-Йорк Джайентс",
-      "home": "Детройт Лайонс ",
-      "away": "Нью-Йорк Джайентс",
-      "sport": "nfl",
-      "league": "NFL",
+      "event_id": "shvetsiya_germaniya_wjc_reg_301226",
+      "title": "Швеция - Германия",
+      "home": "Швеция",
+      "away": "Германия",
+      "sport": "hockey",
+      "league": "WJC",
       "status": "upcoming",
-      "datetime_source": "2026-12-29T04:15:00+03:00",
-      "datetime_kyiv": "2026-12-29T03:15:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 03:15",
-      "kinescope_id": "0cHtfJQR4acxrPqZ3ZcumC",
-      "embed_url": "https://embed.new.video/0cHtfJQR4acxrPqZ3ZcumC",
+      "datetime_source": "2026-12-30T04:30:00+03:00",
+      "datetime_kyiv": "2026-12-30T03:30:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 03:30",
+      "kinescope_id": "0cHuZEWAYmhAddRPymevvW",
+      "embed_url": "https://embed.new.video/0cHuZEWAYmhAddRPymevvW",
       "streams": [
         {
-          "title": "Детройт Лайонс – Нью-Йорк Джайентс",
-          "m3u8": "https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8"
+          "title": "Швеция - Германия",
+          "m3u8": "https://live-ng.kinescopecdn.net/418e2603-432f-4241-8f68-c138416d0a95/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/418e2603-432f-4241-8f68-c138416d0a95/master.m3u8"
     },
     {
-      "event_id": "vankuver_kingz_nhl_reg_291226",
-      "title": "Ванкувер Кэнакс - Лос-Анджелес Кингз",
-      "home": "Ванкувер Кэнакс",
-      "away": "Лос-Анджелес Кингз",
+      "event_id": "kolorado_sent_luis_nhl_reg_301226",
+      "title": "Колорадо Эвеланш - Сент-Луис Блюз",
+      "home": "Колорадо Эвеланш",
+      "away": "Сент-Луис Блюз",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-29T05:30:00+03:00",
-      "datetime_kyiv": "2026-12-29T04:30:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 04:30",
-      "kinescope_id": "0cHsS61EMf4opvZirDbcTb",
-      "embed_url": "https://embed.new.video/0cHsS61EMf4opvZirDbcTb",
+      "datetime_source": "2026-12-30T05:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T04:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 04:00",
+      "kinescope_id": "0cHv174pcWuxgb6DXdv8FJ",
+      "embed_url": "https://embed.new.video/0cHv174pcWuxgb6DXdv8FJ",
       "streams": [
         {
-          "title": "Ванкувер - Лос-Анджелес",
-          "m3u8": "https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8"
+          "title": "Колорадо - Сент-Луис",
+          "m3u8": "https://live-ng.kinescopecdn.net/00f6dd9c-9896-456c-999d-397c9f21c84b/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/00f6dd9c-9896-456c-999d-397c9f21c84b/master.m3u8"
+    },
+    {
+      "event_id": "yuta_nyu_dzhersi_nhl_reg_301226",
+      "title": "Юта Маммот - Нью-Джерси Девилз",
+      "home": "Юта Маммот",
+      "away": "Нью-Джерси Девилз",
+      "sport": "hockey",
+      "league": "NHL",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T05:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T04:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 04:00",
+      "kinescope_id": "0cHv19Dqopt9PPZUeLwCRJ",
+      "embed_url": "https://embed.new.video/0cHv19Dqopt9PPZUeLwCRJ",
+      "streams": [
+        {
+          "title": "Юта - Нью-Джерси",
+          "m3u8": "https://live-ng.kinescopecdn.net/9e9142cf-707b-4257-a7f0-54b62dc82846/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/9e9142cf-707b-4257-a7f0-54b62dc82846/master.m3u8"
+    },
+    {
+      "event_id": "sietl_filadelfiya_nhl_reg_301226",
+      "title": "Сиэтл Кракен - Филадельфия Флайерз",
+      "home": "Сиэтл Кракен",
+      "away": "Филадельфия Флайерз",
+      "sport": "hockey",
+      "league": "NHL",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T05:40:00+03:00",
+      "datetime_kyiv": "2026-12-30T04:40:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 04:40",
+      "kinescope_id": "0cHv1cozvKnBRWuhfxMP5G",
+      "embed_url": "https://embed.new.video/0cHv1cozvKnBRWuhfxMP5G",
+      "streams": [
+        {
+          "title": "Сиэтл - Филадельфия",
+          "m3u8": "https://live-ng.kinescopecdn.net/33c6d2be-e75f-4656-81d2-6c0af4818211/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/33c6d2be-e75f-4656-81d2-6c0af4818211/master.m3u8"
+    },
+    {
+      "event_id": "anahaym_toronto_nhl_reg_301226",
+      "title": "Анахайм Дакс - Торонто Мейпл Лифс",
+      "home": "Анахайм Дакс",
+      "away": "Торонто Мейпл Лифс",
+      "sport": "hockey",
+      "league": "NHL",
+      "status": "upcoming",
+      "datetime_source": "2026-12-30T06:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T05:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 05:00",
+      "kinescope_id": "0cHv1eBAD3mXCWz525C12J",
+      "embed_url": "https://embed.new.video/0cHv1eBAD3mXCWz525C12J",
+      "streams": [
+        {
+          "title": "Анахайм - Торонто",
+          "m3u8": "https://live-ng.kinescopecdn.net/5e36efa8-6737-4c9b-b94e-f3c91cdd0f8f/master.m3u8"
+        }
+      ],
+      "m3u8": "https://live-ng.kinescopecdn.net/5e36efa8-6737-4c9b-b94e-f3c91cdd0f8f/master.m3u8"
     }
   ],
   "errors": [
+    {
+      "event_id": "rokets_leykers_nba_reg_301226",
+      "title": "Хьюстон Рокетс - Лос-Анджелес Лейкерс",
+      "error": "Request failed for https://embed.new.video/0cHv8tZJBsDPkuPoTDc6Yq: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "nets_bleyzers_nba_reg_301226",
+      "title": "Бруклин Нетс - Портленд Трэйл Блэйзерс",
+      "error": "Request failed for https://embed.new.video/0cHv8stNw5W39fTjSGSFyq: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "siksers_kingz_nba_reg_301226",
+      "title": "Филадельфия Севенти Сиксерс - Сакраменто Кингз",
+      "error": "Request failed for https://embed.new.video/0cHv8tdCYfcB2Xrft94cef: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "chikago_vegas_nhl_reg_301226",
+      "title": "Чикаго Блэкхокс - Вегас Голден Найтс",
+      "error": "Request failed for https://embed.new.video/0cHv14QmyWoKGk2rs6YmXf: <urlopen error timed out>"
+    },
+    {
+      "event_id": "hit_maveriks_nba_reg_301226",
+      "title": "Майами Хит - Даллас Маверикс",
+      "error": "Request failed for https://embed.new.video/0cHv8np48f69PoLLQT7ao5: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "baks_tander_nba_reg_301226",
+      "title": "Милуоки Бакс - Оклахома-Сити Тандер",
+      "error": "Request failed for https://embed.new.video/0cHv8qKWz1hmXKxVJVCBJ5: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "spyors_grizzlis_nba_reg_301226",
+      "title": "Сан-Антонио Спёрс - Мемфис Гриззлис",
+      "error": "Request failed for https://embed.new.video/0cHv8rEJiWYBdGEVpNaDfu: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "bullz_hoks_nba_reg_301226",
+      "title": "Чикаго Буллз - Атланта Хокс",
+      "error": "Request failed for https://embed.new.video/0cHv8iENNLuvTP6wDSatFs: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "klippers_peysers_nba_reg_301226",
+      "title": "Лос-Анджелес Клипперс - Индиана Пэйсерс",
+      "error": "Request failed for https://embed.new.video/0cHv8jDpuPVeNsXURtBUKf: HTTP Error 403: Forbidden"
+    },
+    {
+      "event_id": "medzhik_hornets_nba_reg_301226",
+      "title": "Орландо Мэджик - Шарлотт Хорнетс",
+      "error": "Request failed for https://embed.new.video/0cHv8mCAc6o71ki9h2KDif: HTTP Error 403: Forbidden"
+    },
     {
       "event_id": "everton_siti_epl_18_tur_291226",
       "title": "Эвертон - Манчестер Сити",
@@ -212,26 +367,6 @@
       "event_id": "hall_lids_epl_18_tur_291226",
       "title": "Халл Сити - Лидс Юнайтед",
       "error": "Request failed for https://embed.new.video/0cHtuYDczSW7AwWPaMs7H3: HTTP Error 403: Forbidden"
-    },
-    {
-      "event_id": "vulvz_naggets_nba_reg_291226",
-      "title": "Миннесота Тимбервулвз - Денвер Наггетс",
-      "error": "Request failed for https://embed.new.video/0cHt6zkw9t9V73BayUPjuL: HTTP Error 403: Forbidden"
-    },
-    {
-      "event_id": "uorriorz_sanz_nba_reg_291226",
-      "title": "Голден Стэйт Уорриорз - Финикс Санз",
-      "error": "Request failed for https://embed.new.video/0cHt6xpQxzi54wF9XpRBuG: HTTP Error 403: Forbidden"
-    },
-    {
-      "event_id": "kavs_seltiks_nba_reg_291226",
-      "title": "Кливленд Кавальерс - Бостон Селтикс",
-      "error": "Request failed for https://embed.new.video/0cHt6vCsKQr9D3uKpKF1z3: HTTP Error 403: Forbidden"
-    },
-    {
-      "event_id": "pelikans_reptors_nba_reg_291226",
-      "title": "Нью-Орлеан Пеликанс - Торонто Рэпторс",
-      "error": "Request failed for https://embed.new.video/0cHt6sH7dsTR3iWT172dDb: HTTP Error 403: Forbidden"
     }
   ]
 }
