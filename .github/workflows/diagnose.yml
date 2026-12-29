@@ -1,0 +1,80 @@
+name: Diagnose Kinescope 403
+
+on:
+  workflow_dispatch:
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare HTTP clients and headers
+        run: |
+          python - <<'PY'
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+
+          urls = {
+              "Everton-Man-City": "https://embed.new.video/0cHtv4xqGRzjuxGTQnzRCy",
+              "Hull-Leeds": "https://embed.new.video/0cHtuYDczSW7AwWPaMs7H3",
+          }
+          ua = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+          variants = {
+              "urllib_current": {
+                  "User-Agent": ua,
+                  "Referer": "https://sportcast.online/",
+                  "Origin": "https://sportcast.online",
+                  "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                  "Accept-Language": "uk-UA,uk;q=0.9,en-US;q=0.8,en;q=0.7",
+                  "Upgrade-Insecure-Requests": "1",
+                  "Sec-Fetch-Dest": "iframe",
+                  "Sec-Fetch-Mode": "navigate",
+                  "Sec-Fetch-Site": "cross-site",
+              },
+              "urllib_no_sec_fetch": {
+                  "User-Agent": ua,
+                  "Referer": "https://sportcast.online/",
+                  "Origin": "https://sportcast.online",
+                  "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                  "Accept-Language": "uk-UA,uk;q=0.9,en-US;q=0.8,en;q=0.7",
+                  "Upgrade-Insecure-Requests": "1",
+              },
+              "urllib_chrome_desktop": {
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                  "Referer": "https://sportcast.online/events",
+                  "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                  "Accept-Language": "en-US,en;q=0.9",
+                  "Upgrade-Insecure-Requests": "1",
+              },
+          }
+
+          for label, url in urls.items():
+              print(f"\\n===== {label} =====")
+              for name, headers in variants.items():
+                  try:
+                      req = Request(url, headers=headers)
+                      with urlopen(req, timeout=25) as response:
+                          body = response.read()
+                          print(f"{name}: HTTP {response.status}, bytes={len(body)}, playerOptions={b'playerOptions' in body}")
+                  except HTTPError as exc:
+                      body = exc.read(180).decode("utf-8", "replace").replace("\\n", " ")
+                      print(f"{name}: HTTP {exc.code}, body={body[:160]}")
+                  except Exception as exc:
+                      print(f"{name}: ERROR {type(exc).__name__}: {exc}")
+
+          PY
+
+      - name: Compare curl
+        run: |
+          for url in \
+            "https://embed.new.video/0cHtv4xqGRzjuxGTQnzRCy" \
+            "https://embed.new.video/0cHtuYDczSW7AwWPaMs7H3"
+          do
+            echo "===== curl: $url ====="
+            curl -sS -L --max-time 25 \
+              -A "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36" \
+              -e "https://sportcast.online/" \
+              -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" \
+              -o /tmp/embed.html -w "HTTP %{http_code}; bytes %{size_download}\\n" "$url"
+            grep -q "playerOptions" /tmp/embed.html && echo "playerOptions: yes" || echo "playerOptions: no"
+          done
