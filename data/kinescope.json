@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:25:16+02:00",
+  "updated_at": "2026-12-29T22:38:04+02:00",
   "timezone": "Europe/Kyiv",
   "source": "https://sportcast.online/api/events",
   "events_total": 278,
@@ -35,7 +35,7 @@
       "away": "США",
       "sport": "hockey",
       "league": "WJC",
-      "status": "upcoming",
+      "status": "live",
       "datetime_source": "2026-12-29T23:30:00+03:00",
       "datetime_kyiv": "2026-12-29T22:30:00+02:00",
       "datetime_kyiv_display": "29.12.2026 22:30",
@@ -327,62 +327,62 @@
     {
       "event_id": "rokets_leykers_nba_reg_301226",
       "title": "Хьюстон Рокетс - Лос-Анджелес Лейкерс",
-      "error": "Request failed for https://embed.new.video/0cHv8tZJBsDPkuPoTDc6Yq: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8tZJBsDPkuPoTDc6Yq: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "nets_bleyzers_nba_reg_301226",
       "title": "Бруклин Нетс - Портленд Трэйл Блэйзерс",
-      "error": "Request failed for https://embed.new.video/0cHv8stNw5W39fTjSGSFyq: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8stNw5W39fTjSGSFyq: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "siksers_kingz_nba_reg_301226",
       "title": "Филадельфия Севенти Сиксерс - Сакраменто Кингз",
-      "error": "Request failed for https://embed.new.video/0cHv8tdCYfcB2Xrft94cef: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8tdCYfcB2Xrft94cef: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "hit_maveriks_nba_reg_301226",
       "title": "Майами Хит - Даллас Маверикс",
-      "error": "Request failed for https://embed.new.video/0cHv8np48f69PoLLQT7ao5: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8np48f69PoLLQT7ao5: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "baks_tander_nba_reg_301226",
       "title": "Милуоки Бакс - Оклахома-Сити Тандер",
-      "error": "Request failed for https://embed.new.video/0cHv8qKWz1hmXKxVJVCBJ5: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8qKWz1hmXKxVJVCBJ5: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "spyors_grizzlis_nba_reg_301226",
       "title": "Сан-Антонио Спёрс - Мемфис Гриззлис",
-      "error": "Request failed for https://embed.new.video/0cHv8rEJiWYBdGEVpNaDfu: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8rEJiWYBdGEVpNaDfu: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "bullz_hoks_nba_reg_301226",
       "title": "Чикаго Буллз - Атланта Хокс",
-      "error": "Request failed for https://embed.new.video/0cHv8iENNLuvTP6wDSatFs: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8iENNLuvTP6wDSatFs: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "klippers_peysers_nba_reg_301226",
       "title": "Лос-Анджелес Клипперс - Индиана Пэйсерс",
-      "error": "Request failed for https://embed.new.video/0cHv8jDpuPVeNsXURtBUKf: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8jDpuPVeNsXURtBUKf: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "medzhik_hornets_nba_reg_301226",
       "title": "Орландо Мэджик - Шарлотт Хорнетс",
-      "error": "Request failed for https://embed.new.video/0cHv8mCAc6o71ki9h2KDif: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHv8mCAc6o71ki9h2KDif: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "everton_siti_epl_18_tur_291226",
       "title": "Эвертон - Манчестер Сити",
-      "error": "Request failed for https://embed.new.video/0cHtv4xqGRzjuxGTQnzRCy: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHtv4xqGRzjuxGTQnzRCy: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "tottenhem_brayton_epl_18_tur_291226",
       "title": "Тоттенхэм Хотспур - Брайтон энд Хоув Альбион",
-      "error": "Request failed for https://embed.new.video/0cHtuSBtZbjHQ88Z6CGCQm: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHtuSBtZbjHQ88Z6CGCQm: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
       "event_id": "hall_lids_epl_18_tur_291226",
       "title": "Халл Сити - Лидс Юнайтед",
-      "error": "Request failed for https://embed.new.video/0cHtuYDczSW7AwWPaMs7H3: HTTP Error 403: Forbidden"
+      "error": "Request failed for https://embed.new.video/0cHtuYDczSW7AwWPaMs7H3: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     }
   ]
 }
