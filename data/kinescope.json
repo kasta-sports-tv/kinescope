@@ -1,367 +1,246 @@
 {
-  "updated_at": "2026-12-29T23:28:00+02:00",
+  "updated_at": "2026-12-30T20:45:23+02:00",
   "timezone": "Europe/Kyiv",
   "source": "https://sportcast.pro/api/events",
-  "events_total": 278,
-  "events_selected": 26,
-  "events_collected": 14,
-  "events_failed": 12,
+  "events_total": 286,
+  "events_selected": 21,
+  "events_collected": 8,
+  "events_failed": 13,
   "events": [
     {
-      "event_id": "finlyandiya_ssha_nhl_reg_291226",
-      "title": "Финляндия - США",
-      "home": "Финляндия",
-      "away": "США",
-      "sport": "hockey",
-      "league": "WJC",
+      "event_id": "dzhokovich_zverev_six_kings_slam_final_301226",
+      "title": "Новак Джокович - Лоренцо Музетти",
+      "home": "Новак Джокович",
+      "away": "Лоренцо Музетти",
+      "sport": "tennis",
+      "league": "SIX KINGS SLAM",
       "status": "live",
-      "datetime_source": "2026-12-29T23:30:00+03:00",
-      "datetime_kyiv": "2026-12-29T22:30:00+02:00",
-      "datetime_kyiv_display": "29.12.2026 22:30",
-      "kinescope_id": "0cHuZA8K4HxwsWFMBWwPBJ",
-      "embed_url": "https://embed.new.video/0cHuZA8K4HxwsWFMBWwPBJ",
+      "datetime_source": "2026-12-30T21:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T20:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 20:00",
+      "kinescope_id": "0cHwThKvqjo3wH5zjqBDA5",
+      "embed_url": "https://embed.new.video/embed/0cHwThKvqjo3wH5zjqBDA5",
       "streams": [
         {
-          "title": "Финляндия - США",
-          "m3u8": "https://live-ng.kinescopecdn.net/ba8a7f67-49bd-4f2b-9a6b-9ec1b1ddfe1e/master.m3u8"
+          "title": "Новак Джокович – Лоренцо Музетти",
+          "m3u8": "https://live-ng.kinescopecdn.net/68c991fe-1bee-4641-a0b6-80683762ada9/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/ba8a7f67-49bd-4f2b-9a6b-9ec1b1ddfe1e/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/68c991fe-1bee-4641-a0b6-80683762ada9/master.m3u8"
     },
     {
-      "event_id": "norvegiya_kanada_wjc_reg_301226",
-      "title": "Норвегия - Канада",
+      "event_id": "norvegiya_latviya_wjc_reg_301226",
+      "title": "Норвегия - Латвия",
       "home": "Норвегия",
-      "away": "Канада",
+      "away": "Латвия",
       "sport": "hockey",
       "league": "WJC",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T02:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T01:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 01:00",
-      "kinescope_id": "0cHuZCtDqU8cL87Lrrc9kf",
-      "embed_url": "https://embed.new.video/0cHuZCtDqU8cL87Lrrc9kf",
+      "datetime_source": "2026-12-30T22:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T21:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 21:00",
+      "kinescope_id": "0cHwQ5AMnxJf1EBRmRvNab",
+      "embed_url": "https://embed.new.video/0cHwQ5AMnxJf1EBRmRvNab",
       "streams": [
         {
-          "title": "Норвегия - Канада",
-          "m3u8": "https://live-ng.kinescopecdn.net/7b1340b8-1317-49e5-af58-fb5f55631cd3/master.m3u8"
+          "title": "Норвегия - Латвия",
+          "m3u8": "https://live-ng.kinescopecdn.net/a6487025-2738-407c-8c08-8b8883e29c9d/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/7b1340b8-1317-49e5-af58-fb5f55631cd3/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/a6487025-2738-407c-8c08-8b8883e29c9d/master.m3u8"
     },
     {
-      "event_id": "monreal_kolambus_nhl_reg_301226",
-      "title": "Монреаль Канадиенс - Коламбус Блю Джекетс",
-      "home": "Монреаль Канадиенс",
-      "away": "Коламбус Блю Джекетс",
+      "event_id": "aylenders_vashington_nhl_reg_311226",
+      "title": "Нью-Йорк Айлендерс - Вашингтон Кэпиталз",
+      "home": "Нью-Йорк Айлендерс",
+      "away": "Вашингтон Кэпиталз",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 02:00",
-      "kinescope_id": "0cHuZQaG2m88Zdg2uas5B7",
-      "embed_url": "https://embed.new.video/0cHuZQaG2m88Zdg2uas5B7",
+      "datetime_source": "2026-12-31T00:00:00+03:00",
+      "datetime_kyiv": "2026-12-30T23:00:00+02:00",
+      "datetime_kyiv_display": "30.12.2026 23:00",
+      "kinescope_id": "0cHwQbKehv8F9BwbmwtxdY",
+      "embed_url": "https://embed.new.video/0cHwQbKehv8F9BwbmwtxdY",
       "streams": [
         {
-          "title": "Монреаль - Коламбус",
-          "m3u8": "https://live-ng.kinescopecdn.net/b2dd69a9-500a-4a26-b3be-629b731b00a7/master.m3u8"
+          "title": "Айлендерс - Вашингтон",
+          "m3u8": "https://live-ng.kinescopecdn.net/6f470276-5ffb-4251-a381-f34df04e3364/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/b2dd69a9-500a-4a26-b3be-629b731b00a7/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/6f470276-5ffb-4251-a381-f34df04e3364/master.m3u8"
     },
     {
-      "event_id": "ottava_dallas_nhl_reg_301226",
-      "title": "Оттава Сенаторз - Даллас Старз",
-      "home": "Оттава Сенаторз",
-      "away": "Даллас Старз",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-30T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 02:00",
-      "kinescope_id": "0cHuZR2g3p1CytSAR59ksU",
-      "embed_url": "https://embed.new.video/0cHuZR2g3p1CytSAR59ksU",
-      "streams": [
-        {
-          "title": "Оттава - Даллас",
-          "m3u8": "https://live-ng.kinescopecdn.net/2498ea2d-d90a-4099-bbfd-2a73721c739b/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/2498ea2d-d90a-4099-bbfd-2a73721c739b/master.m3u8"
-    },
-    {
-      "event_id": "pittsburg_karolina_nhl_reg_301226",
-      "title": "Питтсбург Пингвинз - Каролина Харрикейнз",
-      "home": "Питтсбург Пингвинз",
-      "away": "Каролина Харрикейнз",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-30T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 02:00",
-      "kinescope_id": "0cHuZSGiA1mQ4K2TRcYBRf",
-      "embed_url": "https://embed.new.video/0cHuZSGiA1mQ4K2TRcYBRf",
-      "streams": [
-        {
-          "title": "Питтсбург - Каролина",
-          "m3u8": "https://live-ng.kinescopecdn.net/88f777c3-6c17-4759-bbcd-8cd837bcac20/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/88f777c3-6c17-4759-bbcd-8cd837bcac20/master.m3u8"
-    },
-    {
-      "event_id": "reyndzhers_detroyt_nhl_reg_301226",
-      "title": "Нью-Йорк Рейнджерс - Детройт Ред Уингз",
-      "home": "Нью-Йорк Рейнджерс",
-      "away": "Детройт Ред Уингз",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-30T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 02:00",
-      "kinescope_id": "0cHuZWNUywkuJF1QXK9aAu",
-      "embed_url": "https://embed.new.video/0cHuZWNUywkuJF1QXK9aAu",
-      "streams": [
-        {
-          "title": "Рейнджерс - Детройт",
-          "m3u8": "https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8"
-    },
-    {
-      "event_id": "tampa_neshvill_nhl_reg_301226",
-      "title": "Тампа-Бэй Лайтнинг - Нэшвилл Предаторз",
-      "home": "Тампа-Бэй Лайтнинг",
-      "away": "Нэшвилл Предаторз",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-30T03:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T02:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 02:00",
-      "kinescope_id": "0cHuZYtk9Aki9Y9ePuuf8o",
-      "embed_url": "https://embed.new.video/0cHuZYtk9Aki9Y9ePuuf8o",
-      "streams": [
-        {
-          "title": "Тампа - Нэшвилл",
-          "m3u8": "https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u8"
-    },
-    {
-      "event_id": "kalgari_san_hose_nhl_reg_301226",
-      "title": "Калгари Флэймз - Сан-Хосе Шаркс",
-      "home": "Калгари Флэймз",
-      "away": "Сан-Хосе Шаркс",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-30T04:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T03:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 03:00",
-      "kinescope_id": "0cHv122W1pNj7JFXw4ihyd",
-      "embed_url": "https://embed.new.video/0cHv122W1pNj7JFXw4ihyd",
-      "streams": [
-        {
-          "title": "Калгари - Сан-Хосе",
-          "m3u8": "https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u8"
-    },
-    {
-      "event_id": "chikago_vegas_nhl_reg_301226",
-      "title": "Чикаго Блэкхокс - Вегас Голден Найтс",
-      "home": "Чикаго Блэкхокс",
-      "away": "Вегас Голден Найтс",
-      "sport": "hockey",
-      "league": "NHL",
-      "status": "upcoming",
-      "datetime_source": "2026-12-30T04:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T03:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 03:00",
-      "kinescope_id": "0cHv14QmyWoKGk2rs6YmXf",
-      "embed_url": "https://embed.new.video/0cHv14QmyWoKGk2rs6YmXf",
-      "streams": [
-        {
-          "title": "Чикаго - Вегас",
-          "m3u8": "https://live-ng.kinescopecdn.net/bcbf367c-c2c5-4cab-87c7-da2844dcae41/master.m3u8"
-        }
-      ],
-      "m3u8": "https://live-ng.kinescopecdn.net/bcbf367c-c2c5-4cab-87c7-da2844dcae41/master.m3u8"
-    },
-    {
-      "event_id": "shvetsiya_germaniya_wjc_reg_301226",
-      "title": "Швеция - Германия",
-      "home": "Швеция",
-      "away": "Германия",
+      "event_id": "germaniya_slovakiya_wjc_reg_311226",
+      "title": "Германия - Словакия",
+      "home": "Германия",
+      "away": "Словакия",
       "sport": "hockey",
       "league": "WJC",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T04:30:00+03:00",
-      "datetime_kyiv": "2026-12-30T03:30:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 03:30",
-      "kinescope_id": "0cHuZEWAYmhAddRPymevvW",
-      "embed_url": "https://embed.new.video/0cHuZEWAYmhAddRPymevvW",
+      "datetime_source": "2026-12-31T01:30:00+03:00",
+      "datetime_kyiv": "2026-12-31T00:30:00+02:00",
+      "datetime_kyiv_display": "31.12.2026 00:30",
+      "kinescope_id": "0cHwQ6yR5driEG9qnBgJUd",
+      "embed_url": "https://embed.new.video/0cHwQ6yR5driEG9qnBgJUd",
       "streams": [
         {
-          "title": "Швеция - Германия",
-          "m3u8": "https://live-ng.kinescopecdn.net/418e2603-432f-4241-8f68-c138416d0a95/master.m3u8"
+          "title": "Германия - Словакия",
+          "m3u8": "https://live-ng.kinescopecdn.net/98eedfd0-cff5-44b4-97e8-118feda31b73/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/418e2603-432f-4241-8f68-c138416d0a95/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/98eedfd0-cff5-44b4-97e8-118feda31b73/master.m3u8"
     },
     {
-      "event_id": "kolorado_sent_luis_nhl_reg_301226",
-      "title": "Колорадо Эвеланш - Сент-Луис Блюз",
-      "home": "Колорадо Эвеланш",
-      "away": "Сент-Луис Блюз",
+      "event_id": "florida_baffalo_nhl_reg_311226",
+      "title": "Флорида Пантерз - Баффало Сейбрз",
+      "home": "Флорида Пантерз",
+      "away": "Баффало Сейбрз",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T05:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T04:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 04:00",
-      "kinescope_id": "0cHv174pcWuxgb6DXdv8FJ",
-      "embed_url": "https://embed.new.video/0cHv174pcWuxgb6DXdv8FJ",
+      "datetime_source": "2026-12-31T03:00:00+03:00",
+      "datetime_kyiv": "2026-12-31T02:00:00+02:00",
+      "datetime_kyiv_display": "31.12.2026 02:00",
+      "kinescope_id": "0cHwQcvgr6UfyZTc3zyNWy",
+      "embed_url": "https://embed.new.video/0cHwQcvgr6UfyZTc3zyNWy",
       "streams": [
         {
-          "title": "Колорадо - Сент-Луис",
-          "m3u8": "https://live-ng.kinescopecdn.net/00f6dd9c-9896-456c-999d-397c9f21c84b/master.m3u8"
+          "title": "Флорида - Баффало",
+          "m3u8": "https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/00f6dd9c-9896-456c-999d-397c9f21c84b/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8"
     },
     {
-      "event_id": "yuta_nyu_dzhersi_nhl_reg_301226",
-      "title": "Юта Маммот - Нью-Джерси Девилз",
-      "home": "Юта Маммот",
-      "away": "Нью-Джерси Девилз",
+      "event_id": "boston_edmonton_nhl_reg_311226",
+      "title": "Бостон Брюинз - Эдмонтон Ойлерз",
+      "home": "Бостон Брюинз",
+      "away": "Эдмонтон Ойлерз",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T05:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T04:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 04:00",
-      "kinescope_id": "0cHv19Dqopt9PPZUeLwCRJ",
-      "embed_url": "https://embed.new.video/0cHv19Dqopt9PPZUeLwCRJ",
+      "datetime_source": "2026-12-31T03:30:00+03:00",
+      "datetime_kyiv": "2026-12-31T02:30:00+02:00",
+      "datetime_kyiv_display": "31.12.2026 02:30",
+      "kinescope_id": "0cHwQdj1iggyqZd8rsGApE",
+      "embed_url": "https://embed.new.video/0cHwQdj1iggyqZd8rsGApE",
       "streams": [
         {
-          "title": "Юта - Нью-Джерси",
-          "m3u8": "https://live-ng.kinescopecdn.net/9e9142cf-707b-4257-a7f0-54b62dc82846/master.m3u8"
+          "title": "Бостон - Эдмонтон",
+          "m3u8": "https://live-ng.kinescopecdn.net/97a88927-f13f-4f46-be5a-fe3c274d222a/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/9e9142cf-707b-4257-a7f0-54b62dc82846/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/97a88927-f13f-4f46-be5a-fe3c274d222a/master.m3u8"
     },
     {
-      "event_id": "sietl_filadelfiya_nhl_reg_301226",
-      "title": "Сиэтл Кракен - Филадельфия Флайерз",
-      "home": "Сиэтл Кракен",
-      "away": "Филадельфия Флайерз",
+      "event_id": "vankuver_sietl_nhl_reg_311226",
+      "title": "Ванкувер Кэнакс - Сиэтл Кракен",
+      "home": "Ванкувер Кэнакс",
+      "away": "Сиэтл Кракен",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T05:40:00+03:00",
-      "datetime_kyiv": "2026-12-30T04:40:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 04:40",
-      "kinescope_id": "0cHv1cozvKnBRWuhfxMP5G",
-      "embed_url": "https://embed.new.video/0cHv1cozvKnBRWuhfxMP5G",
+      "datetime_source": "2026-12-31T05:30:00+03:00",
+      "datetime_kyiv": "2026-12-31T04:30:00+02:00",
+      "datetime_kyiv_display": "31.12.2026 04:30",
+      "kinescope_id": "0cHwQeWKaYRGyLRCrRJYvS",
+      "embed_url": "https://embed.new.video/0cHwQeWKaYRGyLRCrRJYvS",
       "streams": [
         {
-          "title": "Сиэтл - Филадельфия",
-          "m3u8": "https://live-ng.kinescopecdn.net/33c6d2be-e75f-4656-81d2-6c0af4818211/master.m3u8"
+          "title": "Ванкувер - Сиэтл",
+          "m3u8": "https://live-ng.kinescopecdn.net/9dcabbb9-9d4a-4bde-b2cf-10409d921ab0/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/33c6d2be-e75f-4656-81d2-6c0af4818211/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/9dcabbb9-9d4a-4bde-b2cf-10409d921ab0/master.m3u8"
     },
     {
-      "event_id": "anahaym_toronto_nhl_reg_301226",
-      "title": "Анахайм Дакс - Торонто Мейпл Лифс",
-      "home": "Анахайм Дакс",
+      "event_id": "kingz_toronto_nhl_reg_311226",
+      "title": "Лос-Анджелес Кингз - Торонто Мейпл Лифс",
+      "home": "Лос-Анджелес Кингз",
       "away": "Торонто Мейпл Лифс",
       "sport": "hockey",
       "league": "NHL",
       "status": "upcoming",
-      "datetime_source": "2026-12-30T06:00:00+03:00",
-      "datetime_kyiv": "2026-12-30T05:00:00+02:00",
-      "datetime_kyiv_display": "30.12.2026 05:00",
-      "kinescope_id": "0cHv1eBAD3mXCWz525C12J",
-      "embed_url": "https://embed.new.video/0cHv1eBAD3mXCWz525C12J",
+      "datetime_source": "2026-12-31T06:00:00+03:00",
+      "datetime_kyiv": "2026-12-31T05:00:00+02:00",
+      "datetime_kyiv_display": "31.12.2026 05:00",
+      "kinescope_id": "0cHwQh7TELga4L29zSYxV7",
+      "embed_url": "https://embed.new.video/0cHwQh7TELga4L29zSYxV7",
       "streams": [
         {
-          "title": "Анахайм - Торонто",
-          "m3u8": "https://live-ng.kinescopecdn.net/5e36efa8-6737-4c9b-b94e-f3c91cdd0f8f/master.m3u8"
+          "title": "Лос-Анджелес - Торонто",
+          "m3u8": "https://live-ng.kinescopecdn.net/7fd4a1c2-91bd-4714-a420-2836d8e1b2d2/master.m3u8"
         }
       ],
-      "m3u8": "https://live-ng.kinescopecdn.net/5e36efa8-6737-4c9b-b94e-f3c91cdd0f8f/master.m3u8"
+      "m3u8": "https://live-ng.kinescopecdn.net/7fd4a1c2-91bd-4714-a420-2836d8e1b2d2/master.m3u8"
     }
   ],
   "errors": [
     {
-      "event_id": "rokets_leykers_nba_reg_301226",
-      "title": "Хьюстон Рокетс - Лос-Анджелес Лейкерс",
-      "error": "Request failed for https://embed.new.video/0cHv8tZJBsDPkuPoTDc6Yq: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "rokets_uorriorz_nba_reg_311226",
+      "title": "Хьюстон Рокетс - Голден Стэйт Уорриорз",
+      "error": "Request failed for https://embed.new.video/0cHx3v3BX5WtFPpatdtMkJ: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "nets_bleyzers_nba_reg_301226",
-      "title": "Бруклин Нетс - Портленд Трэйл Блэйзерс",
-      "error": "Request failed for https://embed.new.video/0cHv8stNw5W39fTjSGSFyq: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "niks_yuta_nba_reg_311226",
+      "title": "Нью-Йорк Никс - Юта Джаз",
+      "error": "Request failed for https://embed.new.video/0cHx3sYbJXwyCTQhL4Lpcs: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "siksers_kingz_nba_reg_301226",
-      "title": "Филадельфия Севенти Сиксерс - Сакраменто Кингз",
-      "error": "Request failed for https://embed.new.video/0cHv8tdCYfcB2Xrft94cef: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "siksers_sanz_nba_reg_311226",
+      "title": "Филадельфия Севенти Сиксерс - Финикс Санз",
+      "error": "Request failed for https://embed.new.video/0cHx3ud4s6jmUpsWRDrHjU: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "hit_maveriks_nba_reg_301226",
-      "title": "Майами Хит - Даллас Маверикс",
-      "error": "Request failed for https://embed.new.video/0cHv8np48f69PoLLQT7ao5: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "seltiks_bullz_nba_reg_311226",
+      "title": "Бостон Селтикс - Чикаго Буллз",
+      "error": "Request failed for https://embed.new.video/0cHx3s8kosBCuzMc4WZexA: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "baks_tander_nba_reg_301226",
-      "title": "Милуоки Бакс - Оклахома-Сити Тандер",
-      "error": "Request failed for https://embed.new.video/0cHv8qKWz1hmXKxVJVCBJ5: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "uizards_reptors_nba_reg_311226",
+      "title": "Вашингтон Уизардс - Торонто Рэпторс",
+      "error": "Request failed for https://embed.new.video/0cHx3rfZtGS1EnTNkoNEXE: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "spyors_grizzlis_nba_reg_301226",
-      "title": "Сан-Антонио Спёрс - Мемфис Гриззлис",
-      "error": "Request failed for https://embed.new.video/0cHv8rEJiWYBdGEVpNaDfu: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "pelikans_pistons_nba_reg_311226",
+      "title": "Нью-Орлеан Пеликанс - Детройт Пистонс",
+      "error": "Request failed for https://embed.new.video/0cHx3qjvx1hzgwigziibpN: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "bullz_hoks_nba_reg_301226",
-      "title": "Чикаго Буллз - Атланта Хокс",
-      "error": "Request failed for https://embed.new.video/0cHv8iENNLuvTP6wDSatFs: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "villa_liverpul_epl_18_tur_301226",
+      "title": "Астон Вилла - Ливерпуль",
+      "error": "Request failed for https://embed.new.video/0cHwxu37wVgAQB69myyJX7: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "klippers_peysers_nba_reg_301226",
-      "title": "Лос-Анджелес Клипперс - Индиана Пэйсерс",
-      "error": "Request failed for https://embed.new.video/0cHv8jDpuPVeNsXURtBUKf: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "ipsvich_chelsi_epl_18_tur_301226",
+      "title": "Ипсвич Таун - Челси",
+      "error": "Request failed for https://embed.new.video/0cHwxyw2bM6mHCLP3yn8ZW: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "medzhik_hornets_nba_reg_301226",
-      "title": "Орландо Мэджик - Шарлотт Хорнетс",
-      "error": "Request failed for https://embed.new.video/0cHv8mCAc6o71ki9h2KDif: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "koventri_brentford_epl_18_tur_301226",
+      "title": "Ковентри Сити - Брентфорд",
+      "error": "Request failed for https://embed.new.video/0cHwwZwwwtdLjAPjKtd9Ud: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "everton_siti_epl_18_tur_291226",
-      "title": "Эвертон - Манчестер Сити",
-      "error": "Request failed for https://embed.new.video/0cHtv4xqGRzjuxGTQnzRCy: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "pelas_bornmut_epl_18_tur_301226",
+      "title": "Кристал Пэлас - Борнмут",
+      "error": "Request failed for https://embed.new.video/0cHwx8cr3dJV2TydsnRDZf: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "tottenhem_brayton_epl_18_tur_291226",
-      "title": "Тоттенхэм Хотспур - Брайтон энд Хоув Альбион",
-      "error": "Request failed for https://embed.new.video/0cHtuSBtZbjHQ88Z6CGCQm: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "yunayted_sanderlend_nhl_18_tur_301226",
+      "title": "Манчестер Юнайтед - Сандерленд",
+      "error": "Request failed for https://embed.new.video/0cHwxdn57kpUSdcXAVoek3: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     },
     {
-      "event_id": "hall_lids_epl_18_tur_291226",
-      "title": "Халл Сити - Лидс Юнайтед",
-      "error": "Request failed for https://embed.new.video/0cHtuYDczSW7AwWPaMs7H3: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+      "event_id": "nyukasl_forest_epl_18_tur_301226",
+      "title": "Ньюкасл Юнайтед - Ноттингем Форест",
+      "error": "Request failed for https://embed.new.video/0cHwxhWd2vaKszCau4RAo9: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
+    },
+    {
+      "event_id": "fulhem_arsenal_epl_18_tur_301226",
+      "title": "Фулхэм - Арсенал",
+      "error": "Request failed for https://embed.new.video/0cHwxnVRQ15ootccJEernW: HTTP 403; server=unknown; content-type=text/html; charset=utf-8; body=<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no\" /> <title>Access forbidden</title> <meta name=\"robots\" content=\"noindex\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"> <link href=\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\" rel=\"stylesheet\"> <style> body { padding: 0px; margin: 0px; overflow: hidden; } html, body, body > div, body > div > div { width: 100%; h"
     }
   ]
 }
